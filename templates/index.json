@@ -22,7 +22,7 @@
         "70194d5c-e6b9-41df-92eb-a18173015f09": {
           "type": "buttons",
           "settings": {
-            "button_label_1": "Browse our Collections",
+            "button_label_1": "'Tis the season... Christmas shop now open!",
             "button_link_1": "shopify://collections",
             "button_style_secondary_1": false,
             "button_label_2": "",
@@ -36,7 +36,7 @@
         "70194d5c-e6b9-41df-92eb-a18173015f09"
       ],
       "settings": {
-        "image": "shopify://shop_images/IMG_8281.jpg",
+        "image": "shopify://shop_images/IMG_9869.jpg",
         "image_height": "large",
         "adapt_height_first_image": false,
         "desktop_text_box_position": "center",
